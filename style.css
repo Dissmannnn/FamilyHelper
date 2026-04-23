@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  padding: 20px;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+.card {
+  background: white;
+  margin-bottom: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+}
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+input,
+select,
+button {
+  padding: 8px;
+  margin: 5px 5px 10px 0;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+input:focus,
+select:focus {
+  border-color: #999;
+  outline: none;
+}
+button {
+  background: #007cba;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover {
+  background: #005a87;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+th {
+  background: #f8f9fa;
+  font-weight: bold;
+}
+.done {
+  text-decoration: line-through;
+  color: #666;
+}
+.btn-small {
+  padding: 4px 8px;
+  margin: 0 2px;
+  font-size: 12px;
+  border: none;
+  cursor: pointer;
+}
+.btn-complete {
+  background: #28a745;
+  color: white;
+}
+.btn-edit {
+  background: #ffc107;
+  color: #333;
+}
+.btn-delete {
+  background: #dc3545;
+  color: white;
+}
+.btn-complete:hover {
+  background: #218838;
+}
+.btn-edit:hover {
+  background: #e0a800;
+}
+.btn-delete:hover {
+  background: #c82333;
+}
+#rating ul {
+  list-style: none;
+}
+#rating li {
+  padding: 8px;
+  background: #f8f9fa;
+  margin: 5px 0;
+  border-left: 3px solid #007cba;
+}
